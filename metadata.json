@@ -1,0 +1,6 @@
+{
+  "name": "工設系空間預約系統",
+  "description": "工業設計學系教室、專業工坊與工作空間查詢、即時使用狀況、線上租借申請、審核進度追蹤與個人預約紀錄管理平台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
